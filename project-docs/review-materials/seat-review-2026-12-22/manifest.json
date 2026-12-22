@@ -1,0 +1,74 @@
+{
+  "checked_on": "2026-12-22",
+  "publication_status": "hold",
+  "files": {
+    "citydec.html": {
+      "url": "https://meeting.sparqdata.com/Public/Minutes/Beatrice?meeting=781464",
+      "sha256": "a38f3d8b2096737859e2643d98f0b261db87051c4966db6ae0683512e88035a6"
+    },
+    "beatricecity.html": {
+      "url": "https://www.beatrice.ne.gov/governance-administration/mayor-and-city-council/city-council-members/",
+      "sha256": "c6949aa2d0a171efaa62b332a7688e6f7a9f6116d20168c7fd788ea15ed0cdb9"
+    },
+    "beatricedir.html": {
+      "url": "https://www.beatrice.ne.gov/contacts-directory/",
+      "sha256": "c3895f481e8887406364afc9361bf5694374b9c31515fe301339f9dc6a169b88"
+    },
+    "Barneston.pdf": {
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Barneston_B2627.pdf",
+      "sha256": "b6b6cd040d3ca51215eb6e978f77198b0aab6df8f8ca5031fe3cc688477f85c5"
+    },
+    "Clatonia.pdf": {
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Clatonia_B2627.pdf",
+      "sha256": "a8eb7d317b8277b50afeeb3298ae0d7651979651923127d4cb1f771de4c17b43"
+    },
+    "Filley.pdf": {
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Filley_B2627.pdf",
+      "sha256": "b4177fadb96ec88f874714a71c910e19cf049770c138b0da372499b04ee80821"
+    },
+    "Liberty.pdf": {
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Liberty_B2627.pdf",
+      "sha256": "f3175cae95f2e5b6ada9af5abb04ef618c4fb34ae66321e51d2c239f2ed3d437"
+    },
+    "Odell.pdf": {
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Odell_B2627.pdf",
+      "sha256": "ee10d003319daeb7e1c4f8cfd4425c85310e1751ea7977607656cf9eb762ffce"
+    },
+    "Pickrell.pdf": {
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Pickrell_B2627.pdf",
+      "sha256": "1808d0b0a24de17557f0992bc97553d144c29587cd97d12ef0a67ca3bd0fb2ef"
+    },
+    "Virginia.pdf": {
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Virginia_B2627.pdf",
+      "sha256": "d088a6b9b5388ad50648d32149d2351131fc7652fd0e35d090f5283b306703af"
+    },
+    "bpsdec.pdf": {
+      "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5306/Bps/82edbf18-2ea8-4c69-91b7-43477504ae61/December-8%2C-2025-Minutes.DOCX.pdf?disposition=inline",
+      "sha256": "44fcdfa6c42c6b8265ef7f97e52283cf2c404ca1c9f96281d1995e425b5d219a"
+    },
+    "f665654.pdf": {
+      "url": "https://meeting.sparqdata.com/Documents/DownloadPDF/927987?org=197",
+      "sha256": "8dffa80a5f767a23fe4d5ac8055ef256e2e425e1d9c5170ead868722061afcb5"
+    },
+    "f670016.pdf": {
+      "url": "https://meeting.sparqdata.com/Documents/DownloadPDF/927988?org=197",
+      "sha256": "81854d8d7ec80d1ea6c25a5aa06e334d3f00df9a6f79b13d9ef626456810792c"
+    },
+    "f781206.pdf": {
+      "url": "https://meeting.sparqdata.com/Documents/DownloadPDF/14818242?org=197",
+      "sha256": "f83bff5c72f7a4fa5d2a83f833960f8beb0feac8d8f281d27c5bcb1e422611e6"
+    },
+    "city2024.html": {
+      "url": "https://cityofbluespringsne.blogspot.com/2024/12/december-17-2024-regular-meeting-of.html",
+      "sha256": "b7b001f753d8bd7cb979764e9431cb66826341f5ec15528f74c69c437eb0fffc"
+    },
+    "city2025.html": {
+      "url": "https://cityofbluespringsne.blogspot.com/2025/03/march-4-2025-regular-session-mayor.html",
+      "sha256": "91ce4f107b8c9d3e4123fe1c340cc66288159e883cbd5a10c48b2bf6e76d1aee"
+    },
+    "city2026.html": {
+      "url": "https://cityofbluespringsne.blogspot.com/2026/12/december-1-2026-regular-session-700-pm.html",
+      "sha256": "6d458993c473e381be5152f29c75122df61cec918dc8af5697aba1ef7599c917"
+    }
+  }
+}

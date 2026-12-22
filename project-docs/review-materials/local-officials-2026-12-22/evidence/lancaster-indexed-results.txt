@@ -1,0 +1,7 @@
+Source: https://www.lancaster.ne.gov/DocumentCenter/View/34321/GN26-Official-Final-Results?bidId=
+Official final results, November 20, 2026. Reviewed 2026-12-22 using the official PDF in the web research tool. Direct curl download returned 403.
+Page 17, Norris Ward 2: Steph Meese 2,751. Ward 4: Aaron Wubbels 2,749. Ward 6: Craig Gana 2,877.
+Page 19, Crete: Marilyn Schacht 504; Eric Fahrlander 510; Greg Hollman 815; Greg Mach 520.
+Page 19, Wilber-Clatonia: Laura Niles 9; Chris Woerner 11; Tim Riechers 12.
+Page 20, Freeman: Kyle Dorn 7; Shawn E. Mencl 7; Theron Troxel 4; Jordan N. Freeman 3.
+These are Lancaster contributions, not full school-district totals. Preserve the district-level combinations in cross-county-totals.json.

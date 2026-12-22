@@ -1,0 +1,580 @@
+{
+  "as_of": "2026-12-22",
+  "publication_status": "hold",
+  "register": "local-officials-2026-12-22",
+  "basis": "Regular cycles only. Use Vote For counts and contest boundaries, independent of officeholder identification. Village and township seat counts use the register's election observations including unnamed seats. Recheck against the next offices notice before release.",
+  "prior_election": 2024,
+  "regular_term_years": 4,
+  "school_contests": {
+    "school-beatrice": {
+      "page": 6,
+      "seats": 3,
+      "gage22": 9,
+      "additional_evidence": {
+        "bps-dec25": 3,
+        "bps-jan26": 1
+      }
+    },
+    "school-crete": {
+      "page": 6,
+      "seats": 3,
+      "additional_evidence": {
+        "lancaster24": 16,
+        "saline24": 5,
+        "crete-oath": null
+      }
+    },
+    "school-diller-odell": {
+      "page": 6,
+      "seats": 3,
+      "wards": [
+        2
+      ],
+      "gage22": 9
+    },
+    "school-freeman": {
+      "page": 7,
+      "seats": 3,
+      "gage22": 9,
+      "additional_evidence": {
+        "freeman-665654": null,
+        "freeman-670016": null,
+        "freeman-781206": null
+      }
+    },
+    "school-lewiston": {
+      "page": 7,
+      "seats": 3,
+      "additional_evidence": {
+        "lewiston-minutes": null
+      },
+      "minutes_roster": {
+        "caption": "December 9, 2026 roll call",
+        "records": [
+          "school-lewiston-linda-searcey-published-roster-255",
+          "school-lewiston-tyler-wehrbein-published-roster-253",
+          "school-lewiston-julie-stake-published-roster-256",
+          "school-lewiston-sharon-mencl-published-roster-252",
+          "school-lewiston-rae-lynne-bredemeier-published-roster-257",
+          "school-lewiston-aaron-rule-published-roster-254"
+        ]
+      }
+    },
+    "school-norris": {
+      "page": 7,
+      "seats": 3,
+      "wards": [
+        1,
+        3,
+        5
+      ],
+      "additional_evidence": {
+        "lancaster24": 14
+      }
+    },
+    "school-southern": {
+      "page": 8,
+      "seats": 3,
+      "gage22": 10,
+      "additional_evidence": {
+        "southern-minutes": null
+      },
+      "minutes_roster": {
+        "caption": "November 9, 2026 roll call",
+        "records": [
+          "school-southern-jeff-argo-published-roster-228",
+          "school-southern-betsy-frerichs-published-roster-227",
+          "school-southern-dana-dorn-published-roster-224",
+          "school-southern-debra-schlake-published-roster-225",
+          "school-southern-jared-mckeever-published-roster-226",
+          "school-southern-david-zimmerman-published-roster-223"
+        ]
+      }
+    },
+    "school-tri-county": {
+      "page": 8,
+      "seats": 3,
+      "additional_evidence": {
+        "tri-minutes": null
+      },
+      "minutes_roster": {
+        "caption": "December 14, 2026 voting record",
+        "records": [
+          "school-tri-county-annette-weise-published-roster-247",
+          "school-tri-county-dustin-gronemeyer-published-roster-250",
+          "school-tri-county-tom-koch-published-roster-251",
+          "school-tri-county-brian-scherling-published-roster-248",
+          "school-tri-county-brian-quackenbush-published-roster-249"
+        ],
+        "additional_members": [
+          "Brandon Esau"
+        ]
+      }
+    },
+    "school-wilber-clatonia": {
+      "page": 8,
+      "seats": 3,
+      "additional_evidence": {
+        "saline24": 5
+      }
+    }
+  },
+  "other_contests": [
+    {
+      "name": "Gage County supervisors",
+      "seats": 3,
+      "districts": [
+        2,
+        4,
+        6
+      ],
+      "rule": "supervisor-rule",
+      "page": 3,
+      "anchor": "supervisors",
+      "kind": "county",
+      "additional_evidence": {
+        "county-start": null,
+        "county": null,
+        "gage26": 4
+      },
+      "incumbents": [
+        {
+          "area": 1,
+          "name": "Eddie Dorn",
+          "ends": 2027
+        },
+        {
+          "area": 2,
+          "name": "Emily Haxby",
+          "ends": 2029
+        },
+        {
+          "area": 3,
+          "name": "Erich Tiemann",
+          "ends": 2027
+        },
+        {
+          "area": 4,
+          "name": "Rick Clabaugh",
+          "ends": 2029
+        },
+        {
+          "area": 5,
+          "name": "Gary Lytle",
+          "ends": 2027
+        },
+        {
+          "area": 6,
+          "name": "Rex Adams",
+          "ends": 2029
+        },
+        {
+          "area": 7,
+          "name": "Terry Jurgens",
+          "ends": 2027
+        }
+      ]
+    },
+    {
+      "name": "Beatrice City Council",
+      "seats": 4,
+      "wards": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rule": "beatrice-rule",
+      "page": 8,
+      "anchor": "city-council",
+      "kind": "city",
+      "additional_evidence": {
+        "beatrice-start": null,
+        "city": null,
+        "city-members": null,
+        "gage26": 11,
+        "city-dec7": null
+      },
+      "incumbents": [
+        {
+          "area": 1,
+          "name": "Gary Barnard",
+          "ends": 2028,
+          "role": "Council President"
+        },
+        {
+          "area": 1,
+          "name": "Terry Doyle",
+          "ends": 2030
+        },
+        {
+          "area": 2,
+          "name": "Ted Fairbanks",
+          "ends": 2028
+        },
+        {
+          "area": 2,
+          "name": "Dave Eskra",
+          "ends": 2030
+        },
+        {
+          "area": 3,
+          "name": "Dana Hydo",
+          "ends": 2028
+        },
+        {
+          "area": 3,
+          "name": "Mike McLain",
+          "ends": 2030
+        },
+        {
+          "area": 4,
+          "name": "Alex Eckhoff",
+          "ends": 2028
+        },
+        {
+          "area": 4,
+          "name": "Rod Aden",
+          "ends": 2030
+        }
+      ],
+      "mayor": {
+        "name": "Duane Ruh",
+        "ends": 2030
+      }
+    },
+    {
+      "name": "Blue Springs City Council",
+      "seats": 2,
+      "at_large": true,
+      "rule": "city-rule",
+      "page": 9,
+      "additional_evidence": {
+        "gage26": 12,
+        "primary26": 1,
+        "city-classes": null,
+        "city-start": null,
+        "blue-springs": null,
+        "blue-2024": null,
+        "blue-2025": null,
+        "blue-2026": null,
+        "vacancy-568": null,
+        "vacancy-569": null
+      },
+      "note": "The 2024 at-large measure passed. The 2026 contest was at large.",
+      "incumbents": [
+        {
+          "name": "Verona Neumann",
+          "ends": 2028
+        },
+        {
+          "name": "Ronnie Rainey",
+          "ends": 2028
+        }
+      ]
+    },
+    {
+      "name": "Wymore City Council",
+      "seats": 2,
+      "wards": [
+        1,
+        2
+      ],
+      "rule": "city-rule",
+      "page": 9,
+      "additional_evidence": {
+        "city-classes": null,
+        "city-start": null,
+        "wymore": null,
+        "wymore-minutes": 1
+      },
+      "incumbents": [
+        {
+          "area": 1,
+          "name": "Max Allen",
+          "ends": 2028
+        },
+        {
+          "area": 2,
+          "name": "Sue Sapp",
+          "ends": 2028
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "supervisor-rule": {
+      "title": "Nebraska § 32-529, county supervisors",
+      "url": "https://www.nebraskalegislature.gov/laws/statutes.php?statute=32-529",
+      "authority": "official"
+    },
+    "beatrice-rule": {
+      "title": "Beatrice mayor and council terms (PDF)",
+      "url": "https://www.beatrice.ne.gov/media/mavhzzw3/2024_annual_comprehensive_financial_report.pdf#page=10",
+      "authority": "official"
+    },
+    "city-rule": {
+      "title": "Nebraska § 32-533, second-class cities",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=32-533",
+      "authority": "official"
+    },
+    "primary26": {
+      "title": "Gage County 2026 primary notice (PDF)",
+      "url": "https://gagecountyne.gov/wp-content/uploads/sites/35/2026/03/NOTICE-of-Elec-w-names-2026-Prim.pdf",
+      "authority": "official"
+    },
+    "city-classes": {
+      "title": "Nebraska city classifications (PDF)",
+      "url": "https://govdocs.nebraska.gov/epubs/L3800/B038-2023.pdf#page=142",
+      "authority": "official"
+    },
+    "city-start": {
+      "title": "Nebraska § 17-104, second-class city council terms",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=17-104",
+      "authority": "official"
+    },
+    "beatrice-start": {
+      "title": "Nebraska § 16-302.01, first-class city council terms",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=16-302.01",
+      "authority": "official"
+    },
+    "city-members": {
+      "title": "Beatrice City Council membership page",
+      "url": "https://www.beatrice.ne.gov/governance-administration/mayor-and-city-council/city-council-members/",
+      "authority": "official"
+    },
+    "wymore": {
+      "title": "Wymore city officials",
+      "url": "https://cityofwymore.com/city-government/city-officials/",
+      "authority": "official"
+    },
+    "wymore-minutes": {
+      "title": "Wymore council minutes, November 18, 2026",
+      "url": "https://cityofwymore.com/wp-content/uploads/Council-Meeting-November-18-2026.pdf",
+      "authority": "official"
+    },
+    "blue-springs": {
+      "title": "Blue Springs City Hall directory",
+      "url": "https://www.bluespringsne.com/",
+      "authority": "official"
+    },
+    "lancaster24": {
+      "title": "Lancaster County official 2024 results",
+      "url": "https://www.lancaster.ne.gov/DocumentCenter/View/25877/GN24-Election-Summary-Report-Final",
+      "authority": "official"
+    },
+    "crete-oath": {
+      "title": "Crete board organization agenda, January 15, 2025",
+      "url": "https://meeting.sparqdata.com/Public/Agenda/439?meeting=669078",
+      "authority": "official"
+    },
+    "county-start": {
+      "title": "Nebraska Constitution, Article XVII, section 5",
+      "url": "https://www.nebraskalegislature.gov/laws/articles.php?article=XVII-5",
+      "authority": "official"
+    },
+    "lewiston-minutes": {
+      "title": "Lewiston board minutes, December 9, 2026",
+      "url": "https://meeting.sparqdata.com/Public/Minutes/391?meeting=780715",
+      "authority": "official"
+    },
+    "southern-minutes": {
+      "title": "Southern board minutes, November 9, 2026",
+      "url": "https://meeting.sparqdata.com/Public/Minutes/southernschooldistrictschools?meeting=776415",
+      "authority": "official"
+    },
+    "tri-minutes": {
+      "title": "Tri County board minutes, December 14, 2026",
+      "url": "https://meeting.sparqdata.com/Public/Minutes/TriCounty?meeting=782140",
+      "authority": "official"
+    },
+    "city-dec7": {
+      "title": "Beatrice council minutes, December 7, 2026",
+      "url": "https://meeting.sparqdata.com/Public/Minutes/Beatrice?meeting=781464",
+      "authority": "official"
+    },
+    "barneston-minutes": {
+      "title": "Barneston minutes, September 16, 2026 (PDF)",
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Barneston_B2627.pdf",
+      "authority": "official"
+    },
+    "clatonia-minutes": {
+      "title": "Clatonia minutes, September 17, 2026 (PDF)",
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Clatonia_B2627.pdf",
+      "authority": "official"
+    },
+    "filley-minutes": {
+      "title": "Filley minutes, September 14, 2026 (PDF)",
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Filley_B2627.pdf",
+      "authority": "official"
+    },
+    "liberty-minutes": {
+      "title": "Liberty minutes, September 14, 2026 (PDF)",
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Liberty_B2627.pdf",
+      "authority": "official"
+    },
+    "odell-minutes": {
+      "title": "Odell minutes, September 9, 2026 (PDF)",
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Odell_B2627.pdf",
+      "authority": "official"
+    },
+    "pickrell-minutes": {
+      "title": "Pickrell minutes, September 21, 2026 (PDF)",
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Pickrell_B2627.pdf",
+      "authority": "official"
+    },
+    "virginia-minutes": {
+      "title": "Virginia minutes, September 14, 2026 (PDF)",
+      "url": "https://auditors.nebraska.gov/Budgets_Filed/2027/Virginia_B2627.pdf",
+      "authority": "official"
+    },
+    "bps-dec25": {
+      "title": "Beatrice school board appointment, December 8, 2025 (PDF)",
+      "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5306/Bps/82edbf18-2ea8-4c69-91b7-43477504ae61/December-8%2C-2025-Minutes.DOCX.pdf?disposition=inline",
+      "authority": "official"
+    },
+    "freeman-665654": {
+      "title": "Freeman board minutes, December 9, 2024",
+      "url": "https://meeting.sparqdata.com/Public/Minutes/197?meeting=665654",
+      "authority": "official"
+    },
+    "freeman-670016": {
+      "title": "Freeman board minutes, January 13, 2025",
+      "url": "https://meeting.sparqdata.com/Public/Minutes/197?meeting=670016",
+      "authority": "official"
+    },
+    "freeman-781206": {
+      "title": "Freeman board minutes, December 14, 2026",
+      "url": "https://meeting.sparqdata.com/Public/Minutes/197?meeting=781206",
+      "authority": "official"
+    },
+    "blue-2024": {
+      "title": "Blue Springs council minutes, December 17, 2024",
+      "url": "https://cityofbluespringsne.blogspot.com/2024/12/december-17-2024-regular-meeting-of.html",
+      "authority": "official"
+    },
+    "blue-2025": {
+      "title": "Blue Springs council minutes, March 4, 2025",
+      "url": "https://cityofbluespringsne.blogspot.com/2025/03/march-4-2025-regular-session-mayor.html",
+      "authority": "official"
+    },
+    "blue-2026": {
+      "title": "Blue Springs council minutes, December 1, 2026",
+      "url": "https://cityofbluespringsne.blogspot.com/2026/12/december-1-2026-regular-session-700-pm.html",
+      "authority": "official"
+    },
+    "vacancy-568": {
+      "title": "Nebraska § 32-568, council vacancies",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=32-568",
+      "authority": "official"
+    },
+    "vacancy-569": {
+      "title": "Nebraska § 32-569, council vacancies",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=32-569",
+      "authority": "official"
+    }
+  },
+  "roster_notes": {
+    "school-freeman": "The 2024 results list Alan John Wiese. The January 2025 and December 2026 minutes use AJ Wiese.",
+    "village-cortland": "The village lists Cheryl Goforth. The election report names Cheryl Moormeier. We haven’t confirmed the change.",
+    "village-adams": "The village lists Larry Agena. The 2026 results include Andy Buhr. The new roster needs confirmation.",
+    "village-pickrell": "The 2024 results don’t name a second trustee. The September roll call doesn’t identify which trustee holds that seat.",
+    "village-odell": "The minutes list Rebecca Sohl. The election results use Becky Sohl.",
+    "school-beatrice": "The board appointed Janet Byars to serve the last three years of a term."
+  },
+  "withhold_rosters": [],
+  "withhold_terms": [],
+  "review_method": "A name requires both a roster or recent minutes and a supported seat cycle. Mapped rosters are pinned by area and name for term reconciliation. End dates are the regular transition months. Holdover service and filings are not predicted. Skip an unresolved match even if only one name remains.",
+  "review_notes": {
+    "county": "Even districts elected 2024, Gage p. 3. Odd districts finish their current terms in January 2027 regardless of reelection on pp. 4–5 of the 2026 report.",
+    "city": "December 7 oath and council president proceedings, items 4–6, and both city directories checked December 22 agree with the 2026 transition. Earlier indexed membership page showed McLain as mayor, Fairbanks as president, Zarybnicky in Ward 3 and Ruh in Ward 4. Ruh is mayor through December 2030. Barnard’s presidency is a leadership role, independent of his Ward 1 term.",
+    "blue-springs": "Sedlacek won Ward 2 but was serving as mayor when he declared the council vacancy December 17, 2024. The council approved Rainey 3–0 on March 4, 2025. Rainey and Neumann both voted after the December 1, 2026 oaths and appear on the city roster. The separate vacancy from Hughes declining the 2026 seat does not change these continuing terms.",
+    "wymore": "November roll and city roster use Max Allen and Sue Sapp for Roy Max Allen and Susan E. Sapp, 2024 pp. 9–10.",
+    "school-crete": "Gage p. 6, Lancaster p. 16 and Saline p. 5 yield Kuntz 2120, Conway 1843, Krejci 1738, Piening 1493. January agenda identifies the same three newly elected members.",
+    "school-norris": "Lancaster pp. 14–15 and Gage p. 7 both show Burbach, Devine and Kubicek leading their wards.",
+    "village": "Use the 2024 election for the seat cycle and dated rolls for membership. September minutes in the 2026–27 budget filings predate the December changeover. Keep these partial lists dated. Clatonia also lists Schuerman in the December 14 roll and votes. Filley records unique surnames in roll call and votes. Odell lists Rebecca Sohl for Becky Sohl. Pickrell has unassigned write-ins in both 2024 and 2026. Do not assign either Detert or Strader a term without the canvass or appointment record.",
+    "school-beatrice": "December 8, 2025 item 8.3 appointed Janet Byars for the remaining three years by a 5–0 vote. January 12, 2026 item 3.1 documents the oath.",
+    "school-freeman": "2024 p. 7 winners Buhr, Ideus and Alan John Wiese. The December 2024 to January 2025 reorganization shows AJ Wiese entering the roll as Meints leaves, with the other five unchanged. AJ Wiese votes again December 14, 2026. Strong match by initials, surname and transition, no explicit alias statement."
+  },
+  "term_links": {
+    "village-adams-jason-othmer-published-roster-121": "December 2024–December 2028",
+    "village-adams-david-schlake-published-roster-122": "December 2024–December 2028",
+    "village-cortland-taylor-burkey-published-roster-124": "December 2024–December 2028",
+    "village-cortland-chase-meints-published-roster-125": "December 2024–December 2028",
+    "school-crete-justin-kuntz-published-roster-241": "January 2025–January 2029",
+    "school-crete-vince-krejci-published-roster-243": "January 2025–January 2029",
+    "school-crete-michaela-mc-conway-published-roster-246": "January 2025–January 2029",
+    "school-beatrice-janet-byars-published-roster-207": "January 2026–January 2029"
+  },
+  "village_contests": {
+    "village-barneston": {
+      "continuing_records": [
+        "village-barneston-taylor-mchenry-election-2024-75",
+        "village-barneston-art-g-monfelt-election-2024-76"
+      ],
+      "additional_evidence": {
+        "barneston-minutes": 17
+      },
+      "caption": "Trustees with terms ending in 2028 · September 16, 2026 minutes"
+    },
+    "village-clatonia": {
+      "continuing_records": [
+        "village-clatonia-john-schuerman-election-2024-77"
+      ],
+      "additional_evidence": {
+        "clatonia-minutes": 18
+      },
+      "caption": "Trustees in the December 14, 2026 minutes"
+    },
+    "village-filley": {
+      "continuing_records": [
+        "village-filley-jordan-junker-election-2024-81",
+        "village-filley-donald-e-alm-election-2024-82",
+        "village-filley-randy-schmidt-election-2024-83"
+      ],
+      "additional_evidence": {
+        "filley-minutes": 23
+      },
+      "caption": "Trustees with terms ending in 2028 · September 14, 2026 minutes"
+    },
+    "village-liberty": {
+      "continuing_records": [
+        "village-liberty-gloria-thomsen-election-2024-84",
+        "village-liberty-roger-theye-election-2024-85"
+      ],
+      "additional_evidence": {
+        "liberty-minutes": 15
+      },
+      "caption": "Trustees with terms ending in 2028 · September 14, 2026 minutes"
+    },
+    "village-odell": {
+      "continuing_records": [
+        "village-odell-perry-gydesen-election-2024-86",
+        "village-odell-becky-sohl-election-2024-87"
+      ],
+      "additional_evidence": {
+        "odell-minutes": 17
+      },
+      "caption": "Trustees with terms ending in 2028 · September 9, 2026 minutes"
+    },
+    "village-pickrell": {
+      "continuing_records": [
+        "village-pickrell-kenneth-r-schuster-election-2024-88"
+      ],
+      "additional_evidence": {
+        "pickrell-minutes": 24
+      },
+      "caption": "Trustees with terms ending in 2028 · September 21, 2026 minutes"
+    },
+    "village-virginia": {
+      "continuing_records": [
+        "village-virginia-max-harder-election-2024-90",
+        "village-virginia-linda-searcey-election-2024-91"
+      ],
+      "additional_evidence": {
+        "virginia-minutes": 15
+      },
+      "caption": "Trustees with terms ending in 2028 · September 14, 2026 minutes"
+    }
+  }
+}

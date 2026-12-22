@@ -1,0 +1,181 @@
+{
+  "Crete": {
+    "counties": {
+      "Gage": {
+        "Marilyn Schacht": 1,
+        "Eric Fahrlander": 0,
+        "Greg Hollman": 1,
+        "Greg Mach": 1
+      },
+      "Saline": {
+        "Marilyn Schacht": 1031,
+        "Eric Fahrlander": 1117,
+        "Greg Hollman": 953,
+        "Greg Mach": 715
+      },
+      "Lancaster": {
+        "Marilyn Schacht": 504,
+        "Eric Fahrlander": 510,
+        "Greg Hollman": 815,
+        "Greg Mach": 520
+      }
+    },
+    "sources": [
+      "gage26",
+      "saline26",
+      "lancaster26"
+    ],
+    "pages": {
+      "gage26": 9,
+      "saline26": 12,
+      "lancaster26": 19
+    },
+    "totals": {
+      "Marilyn Schacht": 1536,
+      "Eric Fahrlander": 1627,
+      "Greg Hollman": 1769,
+      "Greg Mach": 1236
+    }
+  },
+  "Tri County": {
+    "counties": {
+      "Gage": {
+        "Aaron Bock": 69,
+        "Brian R. Quackenbush": 174,
+        "Brandon Esau": 174,
+        "Brian Scherling": 179,
+        "Brandon Pohlmann": 113
+      },
+      "Saline": {
+        "Aaron Bock": 136,
+        "Brian R. Quackenbush": 268,
+        "Brandon Esau": 170,
+        "Brian Scherling": 275,
+        "Brandon Pohlmann": 174
+      },
+      "Jefferson": {
+        "Aaron Bock": 159,
+        "Brian R. Quackenbush": 201,
+        "Brandon Esau": 223,
+        "Brian Scherling": 245,
+        "Brandon Pohlmann": 182
+      }
+    },
+    "sources": [
+      "gage26",
+      "saline26",
+      "jefferson26"
+    ],
+    "pages": {
+      "gage26": 11,
+      "saline26": 13,
+      "jefferson26": 11
+    },
+    "totals": {
+      "Aaron Bock": 364,
+      "Brian R. Quackenbush": 643,
+      "Brandon Esau": 567,
+      "Brian Scherling": 699,
+      "Brandon Pohlmann": 469
+    }
+  },
+  "Wilber-Clatonia": {
+    "counties": {
+      "Gage": {
+        "Laura Niles": 168,
+        "Chris Woerner": 146,
+        "Tim Riechers": 149
+      },
+      "Saline": {
+        "Laura Niles": 621,
+        "Chris Woerner": 657,
+        "Tim Riechers": 579
+      },
+      "Lancaster": {
+        "Laura Niles": 9,
+        "Chris Woerner": 11,
+        "Tim Riechers": 12
+      }
+    },
+    "sources": [
+      "gage26",
+      "saline26",
+      "lancaster26"
+    ],
+    "pages": {
+      "gage26": 11,
+      "saline26": 14,
+      "lancaster26": 19
+    },
+    "totals": {
+      "Laura Niles": 798,
+      "Chris Woerner": 814,
+      "Tim Riechers": 740
+    }
+  },
+  "Norris": {
+    "counties": {
+      "Gage": {
+        "Steph Meese": 354,
+        "Aaron Wubbels": 363,
+        "Craig Gana": 388
+      },
+      "Lancaster": {
+        "Steph Meese": 2751,
+        "Aaron Wubbels": 2749,
+        "Craig Gana": 2877
+      }
+    },
+    "sources": [
+      "gage26",
+      "lancaster26"
+    ],
+    "pages": {
+      "gage26": 10,
+      "lancaster26": 17
+    },
+    "totals": {
+      "Steph Meese": 3105,
+      "Aaron Wubbels": 3112,
+      "Craig Gana": 3265
+    }
+  },
+  "Lewiston": {
+    "counties": {
+      "Gage": {
+        "Rae Lynne Bredemeier": 78,
+        "Aaron Rule": 88,
+        "Sharon L. Mencl": 57,
+        "Curtis Sisco": 27
+      },
+      "Johnson": {
+        "Rae Lynne Bredemeier": 37,
+        "Aaron Rule": 44,
+        "Sharon L. Mencl": 30,
+        "Curtis Sisco": 15
+      },
+      "Pawnee": {
+        "Rae Lynne Bredemeier": 88,
+        "Aaron Rule": 120,
+        "Sharon L. Mencl": 48,
+        "Curtis Sisco": 102
+      }
+    },
+    "sources": [
+      "gage26",
+      "johnson26",
+      "pawnee26"
+    ],
+    "pages": {
+      "gage26": 10,
+      "johnson26": 11,
+      "pawnee26": 10
+    },
+    "totals": {
+      "Rae Lynne Bredemeier": 203,
+      "Aaron Rule": 252,
+      "Sharon L. Mencl": 135,
+      "Curtis Sisco": 144
+    }
+  }
+}
